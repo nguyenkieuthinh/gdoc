@@ -1,4 +1,4 @@
-package com.nguyen.docxview;
+package com.nt.docxview;
 
 import java.io.File;
 import java.io.FileInputStream;

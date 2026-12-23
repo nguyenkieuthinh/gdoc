@@ -1,4 +1,4 @@
-package com.nguyen.docxview;
+package com.nt.docxview;
 
 import org.w3c.dom.Document;
 import org.w3c.dom.Element;

@@ -1,4 +1,4 @@
-package com.nguyen.docxview;
+package com.nt.docxview;
 
 import android.app.Activity;
 import android.content.ClipData;
