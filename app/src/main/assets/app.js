@@ -306,7 +306,7 @@ var app = (function () {
     var doc = document.getElementById('doc');
     if (!doc) return;
     doc.style.fontSize = (FONT[data.size] * zoom) + 'px';
-    doc.style.width = (zoom * 100) + '%';
+    doc.style.width = (Math.max(1, zoom) * 100) + '%';
     if (!show) return;
     var badge = document.getElementById('badge');
     badge.textContent = Math.round(zoom * 100) + '%';
